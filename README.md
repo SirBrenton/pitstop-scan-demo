@@ -58,3 +58,9 @@ Example: price breaches explicitly:
 - Do the **top 5 hazards** match your known pain?
 - Do the **signatures** cleanly separate failure modes (timeouts vs 429s vs auth)?
 - If you change `DOLLARS_PER_BREACH`, does the ranking shift in a way that matches your intuition?
+
+---
+
+## License
+
+MIT © 2026 Brent Williams
