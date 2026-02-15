@@ -1,0 +1,16 @@
+# Generated reports (keep folder via reports/.gitkeep)
+reports/pitstop_report/*
+!reports/.gitkeep
+
+# Python noise
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
